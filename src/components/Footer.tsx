@@ -126,7 +126,7 @@ export default function Footer() {
               <h4 className="text-white font-bold text-base mb-4 uppercase tracking-wider text-sm">
                 Stay Safe — Never Share:
               </h4>
-              <ul className="space-y-2">
+              <ul className="space-y-2 mb-6">
                 {safetyTips.map((tip, i) => (
                   <li key={i} className="flex items-start gap-2">
                     <span className="text-red-400 mt-0.5 text-sm flex-shrink-0">✕</span>
@@ -134,7 +134,32 @@ export default function Footer() {
                   </li>
                 ))}
               </ul>
-              <div className="mt-4 bg-amber-900/30 border border-amber-700/40 rounded-xl p-3">
+
+              <h4 className="text-white font-bold text-base mb-4 uppercase tracking-wider text-sm">
+                Creator Info
+              </h4>
+              <div className="space-y-1.5 text-sm text-gray-400">
+                <p className="font-semibold text-gray-200">B.C.PRABHAKAR</p>
+                <p className="flex items-center gap-2">
+                  <span>📞</span> +91 94498 34721
+                </p>
+                <p className="flex items-center gap-2">
+                  <span>📧</span> prabhubc@gmail.com
+                </p>
+                <p className="flex items-center gap-2">
+                  <span>🔗</span> 
+                  <a 
+                    href="https://www.linkedin.com/in/bettadapur-prabhakar" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="hover:text-white underline decoration-gray-600"
+                  >
+                    LinkedIn Profile
+                  </a>
+                </p>
+              </div>
+
+              <div className="mt-6 bg-amber-900/30 border border-amber-700/40 rounded-xl p-3">
                 <p className="text-amber-300 text-xs leading-relaxed">
                   AI is a helpful tool, not a replacement for doctors, lawyers, or financial advisors. Always verify important decisions with qualified professionals.
                 </p>
