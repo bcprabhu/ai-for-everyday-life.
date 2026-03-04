@@ -237,7 +237,18 @@ const useCases: Record<string, {
 
 export default function UseCasesSection() {
   const [active, setActive] = useState("health");
+  const contentRef = useRef<HTMLDivElement>(null);
   const current = useCases[active];
+
+  const handleCategoryClick = (id: string) => {
+    setActive(id);
+    // Smooth scroll to the content area so users see it change
+    if (contentRef.current) {
+      setTimeout(() => {
+        contentRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+      }, 50);
+    }
+  };
 
   return (
     <section id="use-cases" className="py-24 bg-white">
