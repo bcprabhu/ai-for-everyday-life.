@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     statusBarStyle: "default",
     title: "AI Simple",
   },
+  manifest: "/manifest.json",
 };
 
 export default function RootLayout({
