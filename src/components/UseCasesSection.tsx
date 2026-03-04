@@ -326,8 +326,9 @@ export default function UseCasesSection() {
                 </div>
               </motion.div>
             ))}
-          </div>
-        </motion.div>
+            </div>
+          </motion.div>
+        </div>
 
         {/* Bottom motivational note */}
         <motion.div
