@@ -7,6 +7,25 @@ import Script from "next/script";
 export const metadata: Metadata = {
   title: "AI Made Simple — For Everyone",
   description: "Discover how Generative AI can help you in your daily life. Simple, friendly, and designed for non-techies and senior citizens.",
+  openGraph: {
+    title: "AI Made Simple — For Everyone",
+    description: "Simple, friendly AI guidance for senior citizens and non-techies. Learn how AI tools can help your daily routine.",
+    type: "website",
+    locale: "en_US",
+    siteName: "AI Made Simple",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "AI Made Simple — For Everyone",
+    description: "Discover how Generative AI can help you in your daily life. Simple, friendly, and designed for non-techies and senior citizens.",
+  },
+  viewport: "width=device-width, initial-scale=1, maximum-scale=1",
+  themeColor: "#ffffff",
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: "default",
+    title: "AI Simple",
+  },
 };
 
 export default function RootLayout({
