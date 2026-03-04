@@ -6,7 +6,7 @@ import { useState } from "react";
 const categories = [
   {
     id: "health",
-    label: "Health & Wellness",
+    label: "Health & Fitness",
     emoji: "💊",
     color: "bg-red-100 border-red-200 text-red-700",
     activeColor: "bg-red-600 text-white",
