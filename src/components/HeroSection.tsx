@@ -92,27 +92,36 @@ export default function HeroSection() {
           No computers degree needed. No confusing jargon. Just simple, everyday help.
         </motion.p>
 
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.4 }}
-          className="flex flex-col sm:flex-row items-center justify-center gap-4"
-        >
-          <a
-            href="#what-is-ai"
-            className="inline-flex items-center gap-2 bg-gradient-to-r from-violet-600 to-purple-600 text-white font-semibold px-8 py-4 rounded-2xl text-lg shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300"
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, delay: 0.4 }}
+            className="flex flex-col sm:flex-row items-center justify-center gap-4"
           >
-            <Brain className="w-5 h-5" />
-            Start Learning
-          </a>
-          <a
-            href="#tools"
-            className="inline-flex items-center gap-2 bg-white text-gray-700 font-semibold px-8 py-4 rounded-2xl text-lg shadow-md hover:shadow-lg hover:scale-105 transition-all duration-300 border border-gray-200"
-          >
-            <Heart className="w-5 h-5 text-pink-500" />
-            See AI Tools
-          </a>
-        </motion.div>
+            <a
+              href="https://chat.openai.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 bg-gradient-to-r from-violet-600 to-purple-600 text-white font-semibold px-8 py-4 rounded-2xl text-lg shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300"
+            >
+              <Sparkles className="w-5 h-5" />
+              Try AI Free Now
+            </a>
+            <a
+              href="#what-is-ai"
+              className="inline-flex items-center gap-2 bg-white text-gray-700 font-semibold px-8 py-4 rounded-2xl text-lg shadow-md hover:shadow-lg hover:scale-105 transition-all duration-300 border border-gray-200"
+            >
+              <Brain className="w-5 h-5 text-purple-500" />
+              How it Works
+            </a>
+            <a
+              href="#tools"
+              className="hidden md:inline-flex items-center gap-2 bg-white text-gray-700 font-semibold px-8 py-4 rounded-2xl text-lg shadow-md hover:shadow-lg hover:scale-105 transition-all duration-300 border border-gray-200"
+            >
+              <Heart className="w-5 h-5 text-pink-500" />
+              See AI Tools
+            </a>
+          </motion.div>
 
         {/* Trust badges */}
         <motion.div
