@@ -84,6 +84,11 @@ const practiceQuestions = [
 ];
 
 export default function GettingStartedSection() {
+  const copyToClipboard = (text: string) => {
+    navigator.clipboard.writeText(text);
+    alert("Question copied! You can now paste it into ChatGPT.");
+  };
+
   return (
     <section id="get-started" className="py-24 bg-gradient-to-b from-gray-50 to-white">
       <div className="max-w-5xl mx-auto px-4">
@@ -162,7 +167,7 @@ export default function GettingStartedSection() {
             <div className="text-4xl mb-3">🎯</div>
             <h3 className="text-3xl font-extrabold mb-3">Practice Questions to Try Right Now</h3>
             <p className="text-purple-200 text-lg">
-              Copy any of these and paste them into ChatGPT or Gemini. Just to see how it works!
+              Click any question below to <strong>copy it</strong>, then paste it into your AI chat box!
             </p>
           </div>
 
@@ -174,9 +179,10 @@ export default function GettingStartedSection() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.07 }}
-                className="bg-white/15 backdrop-blur-sm border border-white/20 rounded-2xl p-4 flex items-start gap-3 hover:bg-white/25 transition-colors cursor-pointer"
+                onClick={() => copyToClipboard(q)}
+                className="bg-white/15 backdrop-blur-sm border border-white/20 rounded-2xl p-4 flex items-start gap-3 hover:bg-white/25 transition-colors cursor-pointer group"
               >
-                <span className="text-purple-200 text-lg mt-0.5">▸</span>
+                <span className="text-purple-200 text-lg mt-0.5 group-hover:scale-125 transition-transform">📋</span>
                 <p className="text-sm text-white leading-snug">&quot;{q}&quot;</p>
               </motion.div>
             ))}
