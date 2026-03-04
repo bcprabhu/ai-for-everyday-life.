@@ -273,28 +273,29 @@ export default function UseCasesSection() {
         </motion.div>
 
         {/* Category tabs */}
-        <div className="flex flex-wrap justify-center gap-3 mb-10">
-          {categories.map((cat) => (
-            <button
-              key={cat.id}
-              onClick={() => setActive(cat.id)}
-              className={`flex items-center gap-2 px-5 py-2.5 rounded-full font-semibold text-sm border transition-all ${
-                active === cat.id ? cat.activeColor + " shadow-md scale-105 border-transparent" : cat.color + " hover:scale-105"
-              }`}
-            >
-              <span>{cat.emoji}</span> {cat.label}
-            </button>
-          ))}
-        </div>
+          <div className="flex flex-wrap justify-center gap-3 mb-10">
+            {categories.map((cat) => (
+              <button
+                key={cat.id}
+                onClick={() => handleCategoryClick(cat.id)}
+                className={`flex items-center gap-2 px-5 py-2.5 rounded-full font-semibold text-sm border transition-all ${
+                  active === cat.id ? cat.activeColor + " shadow-md scale-105 border-transparent" : cat.color + " hover:scale-105"
+                }`}
+              >
+                <span>{cat.emoji}</span> {cat.label}
+              </button>
+            ))}
+          </div>
 
-        {/* Content area */}
-        <motion.div
-          key={active}
-          initial={{ opacity: 0, y: 15 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.4 }}
-          className="bg-gray-50 rounded-3xl p-6 md:p-10"
-        >
+          {/* Content area */}
+          <div ref={contentRef} className="scroll-mt-24">
+            <motion.div
+              key={active}
+              initial={{ opacity: 0, y: 15 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.4 }}
+              className="bg-gray-50 rounded-3xl p-6 md:p-10"
+            >
           <h3 className="text-3xl font-extrabold text-gray-800 mb-2">{current.title}</h3>
           <p className="text-gray-500 text-lg mb-8">{current.intro}</p>
 
